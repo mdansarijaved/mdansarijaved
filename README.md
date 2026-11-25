@@ -29,14 +29,6 @@ const javed = {
 };
 ```
 
-### 🛠️ Tech stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,go,swift,python,solidity&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,nextjs,react,tailwind,prisma,postgres,redis&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,vercel,git,linux&theme=dark" />
-</p>
-
 ### 📊 GitHub stats
 
 <p align="center">
