@@ -1,0 +1,21 @@
+{
+  "username": "mdansarijaved",
+  "owned_repos_floor": 78,
+  "public_repos_at_seed": 4,
+  "yearly_historical": {
+    "2021": 1,
+    "2022": 10,
+    "2023": 429,
+    "2024": 297,
+    "2025": 327
+  },
+  "language_bytes": {
+    "TypeScript": 5440495,
+    "JavaScript": 2541915,
+    "CSS": 342202,
+    "Swift": 258985,
+    "Go": 187465,
+    "HTML": 155888,
+    "Other": 225800
+  }
+}

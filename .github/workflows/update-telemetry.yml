@@ -1,0 +1,41 @@
+name: Sync GitHub Telemetry SVGs
+
+on:
+  schedule:
+    # Runs daily at 18:35 UTC (00:05 IST midnight Mumbai time)
+    - cron: '35 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-telemetry
+  cancel-in-progress: true
+
+jobs:
+  update-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Regenerate bespoke Chrome // Crimson // Mono telemetry SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional: add a classic/fine-grained PAT secret named GH_STATS_TOKEN
+          # if you also want private-repo language byte shares refreshed automatically.
+          GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+        run: python3 scripts/update_telemetry.py
+
+      - name: Commit updated telemetry SVGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/telemetry-dark.svg assets/telemetry-light.svg scripts/telemetry-baseline.json
+          if git diff --cached --quiet; then
+            echo "Telemetry SVGs already up to date."
+          else
+            git commit -m "chore(telemetry): daily sync [skip ci]"
+            git push
+          fi
