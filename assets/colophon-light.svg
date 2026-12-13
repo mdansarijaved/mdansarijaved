@@ -1,33 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 54" width="840" height="54" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 56" width="840" height="56" fill="none">
   <rect x="2.0" y="12" width="2.04" height="22" fill="#C91512" opacity="0.95" />
-  <rect x="7.5" y="12" width="2.04" height="17" fill="#0B0E0D" opacity="0.8" />
-  <rect x="14.7" y="12" width="0.68" height="17" fill="#0B0E0D" opacity="0.8" />
-  <rect x="18.5" y="12" width="2.04" height="17" fill="#0B0E0D" opacity="0.8" />
-  <rect x="25.7" y="12" width="2.72" height="17" fill="#0B0E0D" opacity="0.8" />
-  <rect x="32.0" y="12" width="1.36" height="17" fill="#0B0E0D" opacity="0.8" />
-  <rect x="36.7" y="12" width="2.72" height="17" fill="#0B0E0D" opacity="0.8" />
-  <rect x="43.0" y="12" width="1.36" height="17" fill="#0B0E0D" opacity="0.8" />
-  <rect x="47.7" y="12" width="2.72" height="17" fill="#0B0E0D" opacity="0.8" />
-  <rect x="54.0" y="12" width="2.72" height="17" fill="#0B0E0D" opacity="0.8" />
-  <rect x="62.1" y="12" width="2.04" height="17" fill="#0B0E0D" opacity="0.8" />
+  <rect x="7.5" y="12" width="2.04" height="17" fill="#0A0E0D" opacity="0.8" />
+  <rect x="14.7" y="12" width="0.68" height="17" fill="#0A0E0D" opacity="0.8" />
+  <rect x="18.5" y="12" width="2.04" height="17" fill="#0A0E0D" opacity="0.8" />
+  <rect x="25.7" y="12" width="2.72" height="17" fill="#0A0E0D" opacity="0.8" />
+  <rect x="32.0" y="12" width="1.36" height="17" fill="#0A0E0D" opacity="0.8" />
+  <rect x="36.7" y="12" width="2.72" height="17" fill="#0A0E0D" opacity="0.8" />
+  <rect x="43.0" y="12" width="1.36" height="17" fill="#0A0E0D" opacity="0.8" />
+  <rect x="47.7" y="12" width="2.72" height="17" fill="#0A0E0D" opacity="0.8" />
+  <rect x="54.0" y="12" width="2.72" height="17" fill="#0A0E0D" opacity="0.8" />
+  <rect x="62.1" y="12" width="2.04" height="17" fill="#0A0E0D" opacity="0.8" />
   <rect x="67.6" y="12" width="2.04" height="22" fill="#C91512" opacity="0.95" />
-  <rect x="74.8" y="12" width="2.04" height="17" fill="#0B0E0D" opacity="0.8" />
-  <rect x="80.3" y="12" width="0.68" height="17" fill="#0B0E0D" opacity="0.8" />
-  <rect x="85.8" y="12" width="2.04" height="17" fill="#0B0E0D" opacity="0.8" />
-  <rect x="91.3" y="12" width="1.36" height="17" fill="#0B0E0D" opacity="0.8" />
-  <rect x="96.0" y="12" width="2.72" height="17" fill="#0B0E0D" opacity="0.8" />
-  <rect x="102.3" y="12" width="1.36" height="17" fill="#0B0E0D" opacity="0.8" />
-  <rect x="107.0" y="12" width="2.72" height="17" fill="#0B0E0D" opacity="0.8" />
-  <rect x="113.3" y="12" width="1.36" height="17" fill="#0B0E0D" opacity="0.8" />
-  <rect x="118.0" y="12" width="1.36" height="17" fill="#0B0E0D" opacity="0.8" />
-  <rect x="122.6" y="12" width="2.04" height="17" fill="#0B0E0D" opacity="0.8" />
+  <rect x="74.8" y="12" width="2.04" height="17" fill="#0A0E0D" opacity="0.8" />
+  <rect x="80.3" y="12" width="0.68" height="17" fill="#0A0E0D" opacity="0.8" />
+  <rect x="85.8" y="12" width="2.04" height="17" fill="#0A0E0D" opacity="0.8" />
+  <rect x="91.3" y="12" width="1.36" height="17" fill="#0A0E0D" opacity="0.8" />
+  <rect x="96.0" y="12" width="2.72" height="17" fill="#0A0E0D" opacity="0.8" />
+  <rect x="102.3" y="12" width="1.36" height="17" fill="#0A0E0D" opacity="0.8" />
+  <rect x="107.0" y="12" width="2.72" height="17" fill="#0A0E0D" opacity="0.8" />
+  <rect x="113.3" y="12" width="1.36" height="17" fill="#0A0E0D" opacity="0.8" />
+  <rect x="118.0" y="12" width="1.36" height="17" fill="#0A0E0D" opacity="0.8" />
+  <rect x="122.6" y="12" width="2.04" height="17" fill="#0A0E0D" opacity="0.8" />
   <rect x="129.8" y="12" width="2.04" height="22" fill="#C91512" opacity="0.95" />
-  <text x="2" y="45" fill="#757E79" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="600" letter-spacing="2.6">9 770026 052026</text>
+  <text x="2" y="46" fill="#727C77" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="600" letter-spacing="2.5">9 770026 052026</text>
 
-  <!-- Center Starflare Emblem + Editorial Imprint -->
-  <polygon points="292,22 293.5,26.5 298,28 293.5,29.5 292,34 290.5,29.5 286,28 290.5,26.5" fill="#C91512" />
-  <text x="306" y="32" fill="#757E79" font-family="'Didot', 'Bodoni 72', 'Playfair Display', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-style="italic" font-size="13.5">Mumbai edition — printed on the internet.</text>
+  <polygon points="250.0,26.5 251.4,26.5 250.0,18.3" fill="#C91512" /><polygon points="250.0,26.5 250.0,18.3 248.6,26.5" fill="#E4FFF2" /><polygon points="250.0,26.5 250.0,27.9 258.2,26.5" fill="#C91512" /><polygon points="250.0,26.5 258.2,26.5 250.0,25.1" fill="#E4FFF2" /><polygon points="250.0,26.5 248.6,26.5 250.0,34.7" fill="#C91512" /><polygon points="250.0,26.5 250.0,34.7 251.4,26.5" fill="#E4FFF2" /><polygon points="250.0,26.5 250.0,25.1 241.8,26.5" fill="#C91512" /><polygon points="250.0,26.5 241.8,26.5 250.0,27.9" fill="#E4FFF2" /><polygon points="250.0,26.5 250.6,27.1 252.7,23.8" fill="#C91512" /><polygon points="250.0,26.5 252.7,23.8 249.4,25.9" fill="#E4FFF2" /><polygon points="250.0,26.5 249.4,27.1 252.7,29.2" fill="#C91512" /><polygon points="250.0,26.5 252.7,29.2 250.6,25.9" fill="#E4FFF2" /><polygon points="250.0,26.5 249.4,25.9 247.3,29.2" fill="#C91512" /><polygon points="250.0,26.5 247.3,29.2 250.6,27.1" fill="#E4FFF2" /><polygon points="250.0,26.5 250.6,25.9 247.3,23.8" fill="#C91512" /><polygon points="250.0,26.5 247.3,23.8 249.4,27.1" fill="#E4FFF2" /><circle cx="250.0" cy="26.5" r="1.3" fill="#FFFFFF" />
+  <text x="266" y="30" fill="#727C77" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.4">MUMBAI_EDITION // PRINTED_ON_GITHUB</text>
 
-  <!-- Inline Crimson Pip inside text so it never collides at any font metric! -->
-  <text x="839" y="31" text-anchor="end" fill="#0B0E0D" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.7"><tspan fill="#C91512">■  </tspan>OPEN TO SELECT COLLABORATIONS</text>
+  <text x="839" y="30" text-anchor="end" fill="#0A0E0D" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.4"><tspan fill="#C91512">[●] </tspan>OPEN_TO_SELECT_WORK</text>
 </svg>

@@ -20,16 +20,24 @@
   <a href="https://github.com/mdansarijaved/concat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-concat-dark.svg" /><img alt="Concat — 4K 60fps WebGPU Video Studio" src="./assets/card-concat-light.svg" width="49.2%" /></picture></a>&nbsp;<a href="https://github.com/mdansarijaved/EditsM"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-editsm-dark.svg" /><img alt="EditsM — iOS 35mm Film Photo Editor" src="./assets/card-editsm-light.svg" width="49.2%" /></picture></a>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
+    <img alt="GitHub Telemetry — 1,090 Contributions (12M), 2,153 All-Time, 53-Week Commit Matrix, and Language Distribution" src="./assets/telemetry-dark.svg" width="100%" />
+  </picture>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dossier-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/dossier-light.svg" />
-  <img alt="Career Chronology and Systems Architecture" src="./assets/dossier-dark.svg" width="100%" />
+  <img alt="Execution Log and System Architecture" src="./assets/dossier-dark.svg" width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/colophon-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/colophon-light.svg" />
-  <img alt="Mumbai edition — printed on the internet. Open to select collaborations." src="./assets/colophon-dark.svg" width="100%" />
+  <img alt="Mumbai edition — printed on GitHub. Open to select work." src="./assets/colophon-dark.svg" width="100%" />
 </picture>
 
 </div>

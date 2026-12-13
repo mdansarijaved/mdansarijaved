@@ -1,71 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 310" width="840" height="310" fill="none">
-  <!-- Top Rule -->
-  <line x1="0" y1="2.5" x2="840" y2="2.5" stroke="#DAD4C7" stroke-width="1" />
-  <!-- Center Vertical Rule -->
-  <line x1="428.5" y1="3" x2="428.5" y2="309" stroke="#DAD4C7" stroke-width="1" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" width="840" height="320" fill="none">
+  <line x1="0" y1="1.5" x2="840" y2="1.5" stroke="#D7D1C4" stroke-width="1" />
+  <line x1="428.5" y1="2" x2="428.5" y2="318" stroke="#D7D1C4" stroke-width="1" />
 
-  <!-- LEFT COLUMN: CAREER CHRONOLOGY -->
-  <rect x="0" y="15" width="28" height="15" fill="#C91512" />
-  <text x="14" y="26" text-anchor="middle" fill="#FAF8F4" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2">02</text>
-  <text x="38" y="26.5" fill="#0B0E0D" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="2.2">CAREER CHRONOLOGY</text>
-  <text x="410" y="26.5" text-anchor="end" fill="#757E79" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="1.5">2021 — PRESENT</text>
-  <line x1="0" y1="42.5" x2="412" y2="42.5" stroke="#DAD4C7" stroke-width="1" />
+  <!-- LEFT COLUMN: EXECUTION LOG -->
+  <rect x="0" y="14" width="34" height="16" fill="#C91512" />
+  <text x="17" y="25.5" text-anchor="middle" fill="#FAF8F4" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.0">03</text>
+  <text x="44" y="26" fill="#0A0E0D" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="2.0">EXECUTION_LOG</text>
+  <text x="410" y="26" text-anchor="end" fill="#727C77" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="1.2">[2021 — PRESENT]</text>
+  <line x1="0" y1="42.5" x2="412" y2="42.5" stroke="#D7D1C4" stroke-width="1" />
+
+  <line x1="8.5" y1="62" x2="8.5" y2="270" stroke="#D7D1C4" stroke-width="1" />
 
   <!-- Role 1: Bitespeed -->
-  <rect x="0" y="55" width="3" height="50" fill="#C91512" />
-  <text x="12" y="67.5" fill="#C91512" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">2026 — NOW</text>
-  <text x="108" y="68" fill="#0B0E0D" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="-0.2">Bitespeed <tspan fill="#1B2823" font-family="'Didot', 'Bodoni 72', 'Playfair Display', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-style="italic" font-weight="400" font-size="14">· Software Engineer</tspan></text>
-  <text x="108" y="87" fill="#47524C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">WhatsApp, SMS, email &amp; voice delivery pipelines,</text>
-  <text x="108" y="103" fill="#47524C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">customer journeys, and Postgres billing systems.</text>
-  <line x1="0" y1="118.5" x2="412" y2="118.5" stroke="#E5E0D4" stroke-width="1" />
+  <rect x="5" y="58" width="7" height="7" fill="#C91512" />
+  <text x="22" y="65.5" fill="#C91512" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.8" font-weight="700" letter-spacing="0.5">2026—NOW</text>
+  <text x="104" y="65.5" fill="#0A0E0D" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="12.2" font-weight="700" letter-spacing="-0.2">BITESPEED <tspan fill="#727C77" font-weight="500" font-size="10.2">// SWE</tspan></text>
+  <text x="104" y="84.5" fill="#46524C" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.4" font-weight="400" letter-spacing="-0.15">WhatsApp, SMS, email &amp; voice pipelines,</text>
+  <text x="104" y="100.5" fill="#46524C" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.4" font-weight="400" letter-spacing="-0.15">customer journeys &amp; Postgres billing.</text>
+  <line x1="22" y1="116.5" x2="412" y2="116.5" stroke="#E4DFD3" stroke-width="1" />
 
   <!-- Role 2: Outlier AI -->
-  <text x="2" y="140.5" fill="#757E79" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">2025</text>
-  <text x="108" y="141" fill="#0B0E0D" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="-0.2">Outlier AI <tspan fill="#757E79" font-family="'Didot', 'Bodoni 72', 'Playfair Display', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-style="italic" font-weight="400" font-size="14">· Frontend AI Trainer</tspan></text>
-  <text x="108" y="160" fill="#47524C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Built RLHF interfaces &amp; evaluated frontier code models.</text>
-  <line x1="0" y1="175.5" x2="412" y2="175.5" stroke="#E5E0D4" stroke-width="1" />
+  <rect x="6" y="134" width="5" height="5" fill="#5A756B" />
+  <text x="22" y="140.5" fill="#727C77" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.5">2025</text>
+  <text x="104" y="140.5" fill="#0A0E0D" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="12.2" font-weight="700" letter-spacing="-0.2">OUTLIER_AI <tspan fill="#727C77" font-weight="500" font-size="10.2">// RLHF_TRAINER</tspan></text>
+  <text x="104" y="159.5" fill="#46524C" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.4" font-weight="400" letter-spacing="-0.15">Built RLHF eval UIs &amp; graded code models.</text>
+  <line x1="22" y1="175.5" x2="412" y2="175.5" stroke="#E4DFD3" stroke-width="1" />
 
   <!-- Role 3: Real Dev Squad -->
-  <text x="2" y="197.5" fill="#757E79" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">2024</text>
-  <text x="108" y="198" fill="#0B0E0D" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="-0.2">Real Dev Squad <tspan fill="#757E79" font-family="'Didot', 'Bodoni 72', 'Playfair Display', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-style="italic" font-weight="400" font-size="14">· OSS Contributor</tspan></text>
-  <text x="108" y="217" fill="#47524C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Shipped across dashboard, status &amp; backend services.</text>
-  <line x1="0" y1="232.5" x2="412" y2="232.5" stroke="#E5E0D4" stroke-width="1" />
+  <rect x="6" y="193" width="5" height="5" fill="#5A756B" />
+  <text x="22" y="199.5" fill="#727C77" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.5">2024</text>
+  <text x="104" y="199.5" fill="#0A0E0D" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="12.2" font-weight="700" letter-spacing="-0.2">REAL_DEV_SQUAD <tspan fill="#727C77" font-weight="500" font-size="10.2">// OSS</tspan></text>
+  <text x="104" y="218.5" fill="#46524C" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.4" font-weight="400" letter-spacing="-0.15">Dashboard, status &amp; backend repositories.</text>
+  <line x1="22" y1="234.5" x2="412" y2="234.5" stroke="#E4DFD3" stroke-width="1" />
 
-  <!-- Role 4: Freelance & CS -->
-  <text x="2" y="254.5" fill="#757E79" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">2021 — 2025</text>
-  <text x="108" y="255" fill="#0B0E0D" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="-0.2">Freelance &amp; B.E. CS <tspan fill="#757E79" font-family="'Didot', 'Bodoni 72', 'Playfair Display', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-style="italic" font-weight="400" font-size="14">· Chandigarh Univ.</tspan></text>
-  <text x="108" y="274" fill="#47524C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Client e-commerce stores, payments &amp; 5+ hackathons</text>
-  <text x="108" y="291" fill="#757E79" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="0.6">TECH HACKS 4.0  ·  HACKCBS 6.0  ·  HACKHOUND</text>
+  <!-- Role 4: Freelance & B.E. CS -->
+  <rect x="6" y="252" width="5" height="5" fill="#727C77" />
+  <text x="22" y="258.5" fill="#727C77" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.5">2021—25</text>
+  <text x="104" y="258.5" fill="#0A0E0D" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="12.2" font-weight="700" letter-spacing="-0.2">FREELANCE + B.E._CS <tspan fill="#727C77" font-weight="500" font-size="10.2">// CU</tspan></text>
+  <text x="104" y="277.5" fill="#46524C" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.4" font-weight="400" letter-spacing="-0.15">End-to-end stores, payments &amp; hackathons</text>
+  <text x="104" y="295.5" fill="#727C77" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.0" font-weight="600" letter-spacing="0.3">[TECH_HACKS_4.0 · HACKCBS_6.0 · HACKHOUND]</text>
 
-  <!-- RIGHT COLUMN: ARCHITECTURE & OBSESSIONS -->
-  <rect x="448" y="15" width="28" height="15" fill="#C91512" />
-  <text x="462" y="26" text-anchor="middle" fill="#FAF8F4" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2">03</text>
-  <text x="486" y="26.5" fill="#0B0E0D" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="2.2">SYSTEMS &amp; OBSESSIONS</text>
-  <text x="839" y="26.5" text-anchor="end" fill="#757E79" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="1.5">ARCHITECTURE</text>
-  <line x1="448" y1="42.5" x2="840" y2="42.5" stroke="#DAD4C7" stroke-width="1" />
+  <!-- RIGHT COLUMN: SYSTEM ARCHITECTURE -->
+  <rect x="448" y="14" width="34" height="16" fill="#C91512" />
+  <text x="465" y="25.5" text-anchor="middle" fill="#FAF8F4" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.0">04</text>
+  <text x="492" y="26" fill="#0A0E0D" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="2.0">SYSTEM_ARCHITECTURE</text>
+  <text x="839" y="26" text-anchor="end" fill="#727C77" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="1.2">[DOMAINS]</text>
+  <line x1="448" y1="42.5" x2="840" y2="42.5" stroke="#D7D1C4" stroke-width="1" />
 
-  <!-- Pillar 1 -->
-  <polygon points="454,58 455.3,61.7 459,63 455.3,64.3 454,68 452.7,64.3 449,63 452.7,61.7" fill="#C91512" />
-  <text x="470" y="67.5" fill="#0B0E0D" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="-0.2">Distributed Messaging</text>
-  <text x="470" y="87" fill="#47524C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Queue-driven fan-out, provider rate-limiting, webhook</text>
-  <text x="470" y="103" fill="#47524C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">ingestion &amp; state machines on AWS Lambda, Fargate &amp; SQS.</text>
-  <line x1="448" y1="121.5" x2="840" y2="121.5" stroke="#E5E0D4" stroke-width="1" />
+  <!-- Spec 1 -->
+  <polygon points="455.0,63.0 456.1,63.0 455.0,56.2" fill="#C91512" /><polygon points="455.0,63.0 455.0,56.2 453.9,63.0" fill="#E4FFF2" /><polygon points="455.0,63.0 455.0,64.1 461.8,63.0" fill="#C91512" /><polygon points="455.0,63.0 461.8,63.0 455.0,61.9" fill="#E4FFF2" /><polygon points="455.0,63.0 453.9,63.0 455.0,69.8" fill="#C91512" /><polygon points="455.0,63.0 455.0,69.8 456.1,63.0" fill="#E4FFF2" /><polygon points="455.0,63.0 455.0,61.9 448.2,63.0" fill="#C91512" /><polygon points="455.0,63.0 448.2,63.0 455.0,64.1" fill="#E4FFF2" /><polygon points="455.0,63.0 455.5,63.5 457.1,60.9" fill="#C91512" /><polygon points="455.0,63.0 457.1,60.9 454.5,62.5" fill="#E4FFF2" /><polygon points="455.0,63.0 454.5,63.5 457.1,65.1" fill="#C91512" /><polygon points="455.0,63.0 457.1,65.1 455.5,62.5" fill="#E4FFF2" /><polygon points="455.0,63.0 454.5,62.5 452.9,65.1" fill="#C91512" /><polygon points="455.0,63.0 452.9,65.1 455.5,63.5" fill="#E4FFF2" /><polygon points="455.0,63.0 455.5,62.5 452.9,60.9" fill="#C91512" /><polygon points="455.0,63.0 452.9,60.9 454.5,63.5" fill="#E4FFF2" /><circle cx="455.0" cy="63.0" r="1.3" fill="#FFFFFF" />
+  <text x="470" y="66.5" fill="#0A0E0D" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="-0.1">DISTRIBUTED_MESSAGING</text>
+  <text x="470" y="85.5" fill="#46524C" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.3" font-weight="400" letter-spacing="-0.15">Idempotent queues, rate-limited fan-out, webhooks</text>
+  <text x="470" y="101.5" fill="#46524C" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.3" font-weight="400" letter-spacing="-0.15">&amp; event-driven journey state machines.</text>
+  <text x="470" y="117" fill="#727C77" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.0" font-weight="600" letter-spacing="0.5">BUS :: NODE.JS / AWS_SQS / LAMBDA / FARGATE</text>
+  <line x1="448" y1="128.5" x2="840" y2="128.5" stroke="#E4DFD3" stroke-width="1" />
 
-  <!-- Pillar 2 -->
-  <polygon points="454,137 455.3,140.7 459,142 455.3,143.3 454,147 452.7,143.3 449,142 452.7,140.7" fill="#C91512" />
-  <text x="470" y="146.5" fill="#0B0E0D" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="-0.2">Billing &amp; Relational Core</text>
-  <text x="470" y="166" fill="#47524C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Usage metering, ledger-safe billing workflows, schema</text>
-  <text x="470" y="182" fill="#47524C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">evolution, and query tuning on PostgreSQL &amp; Prisma.</text>
-  <line x1="448" y1="200.5" x2="840" y2="200.5" stroke="#E5E0D4" stroke-width="1" />
+  <!-- Spec 2 -->
+  <polygon points="455.0,147.0 456.1,147.0 455.0,140.2" fill="#C91512" /><polygon points="455.0,147.0 455.0,140.2 453.9,147.0" fill="#E4FFF2" /><polygon points="455.0,147.0 455.0,148.1 461.8,147.0" fill="#C91512" /><polygon points="455.0,147.0 461.8,147.0 455.0,145.9" fill="#E4FFF2" /><polygon points="455.0,147.0 453.9,147.0 455.0,153.8" fill="#C91512" /><polygon points="455.0,147.0 455.0,153.8 456.1,147.0" fill="#E4FFF2" /><polygon points="455.0,147.0 455.0,145.9 448.2,147.0" fill="#C91512" /><polygon points="455.0,147.0 448.2,147.0 455.0,148.1" fill="#E4FFF2" /><polygon points="455.0,147.0 455.5,147.5 457.1,144.9" fill="#C91512" /><polygon points="455.0,147.0 457.1,144.9 454.5,146.5" fill="#E4FFF2" /><polygon points="455.0,147.0 454.5,147.5 457.1,149.1" fill="#C91512" /><polygon points="455.0,147.0 457.1,149.1 455.5,146.5" fill="#E4FFF2" /><polygon points="455.0,147.0 454.5,146.5 452.9,149.1" fill="#C91512" /><polygon points="455.0,147.0 452.9,149.1 455.5,147.5" fill="#E4FFF2" /><polygon points="455.0,147.0 455.5,146.5 452.9,144.9" fill="#C91512" /><polygon points="455.0,147.0 452.9,144.9 454.5,147.5" fill="#E4FFF2" /><circle cx="455.0" cy="147.0" r="1.3" fill="#FFFFFF" />
+  <text x="470" y="150.5" fill="#0A0E0D" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="-0.1">BILLING_&amp;_RELATIONAL_CORE</text>
+  <text x="470" y="169.5" fill="#46524C" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.3" font-weight="400" letter-spacing="-0.15">Usage metering, ledger-safe billing workflows,</text>
+  <text x="470" y="185.5" fill="#46524C" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.3" font-weight="400" letter-spacing="-0.15">schema design &amp; high-volume query tuning.</text>
+  <text x="470" y="201" fill="#727C77" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.0" font-weight="600" letter-spacing="0.5">DB  :: POSTGRESQL / PRISMA / ACID_LEDGERS</text>
+  <line x1="448" y1="212.5" x2="840" y2="212.5" stroke="#E4DFD3" stroke-width="1" />
 
-  <!-- Pillar 3 -->
-  <polygon points="454,216 455.3,219.7 459,221 455.3,222.3 454,226 452.7,222.3 449,221 452.7,219.7" fill="#C91512" />
-  <text x="470" y="225.5" fill="#0B0E0D" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="-0.2">Metal, Shaders &amp; Film</text>
-  <text x="470" y="245" fill="#47524C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Zero-copy WebGPU shaders, WebCodecs media streaming,</text>
-  <text x="470" y="261" fill="#47524C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">and analog film emulation — learning Go &amp; SwiftUI.</text>
+  <!-- Spec 3 -->
+  <polygon points="455.0,231.0 456.1,231.0 455.0,224.2" fill="#C91512" /><polygon points="455.0,231.0 455.0,224.2 453.9,231.0" fill="#E4FFF2" /><polygon points="455.0,231.0 455.0,232.1 461.8,231.0" fill="#C91512" /><polygon points="455.0,231.0 461.8,231.0 455.0,229.9" fill="#E4FFF2" /><polygon points="455.0,231.0 453.9,231.0 455.0,237.8" fill="#C91512" /><polygon points="455.0,231.0 455.0,237.8 456.1,231.0" fill="#E4FFF2" /><polygon points="455.0,231.0 455.0,229.9 448.2,231.0" fill="#C91512" /><polygon points="455.0,231.0 448.2,231.0 455.0,232.1" fill="#E4FFF2" /><polygon points="455.0,231.0 455.5,231.5 457.1,228.9" fill="#C91512" /><polygon points="455.0,231.0 457.1,228.9 454.5,230.5" fill="#E4FFF2" /><polygon points="455.0,231.0 454.5,231.5 457.1,233.1" fill="#C91512" /><polygon points="455.0,231.0 457.1,233.1 455.5,230.5" fill="#E4FFF2" /><polygon points="455.0,231.0 454.5,230.5 452.9,233.1" fill="#C91512" /><polygon points="455.0,231.0 452.9,233.1 455.5,231.5" fill="#E4FFF2" /><polygon points="455.0,231.0 455.5,230.5 452.9,228.9" fill="#C91512" /><polygon points="455.0,231.0 452.9,228.9 454.5,231.5" fill="#E4FFF2" /><circle cx="455.0" cy="231.0" r="1.3" fill="#FFFFFF" />
+  <text x="470" y="234.5" fill="#0A0E0D" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="-0.1">SHADERS_GPU_&amp;_NATIVE_LAB</text>
+  <text x="470" y="253.5" fill="#46524C" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.3" font-weight="400" letter-spacing="-0.15">Zero-copy 4K60 WebGPU compositors, WebCodecs MP4</text>
+  <text x="470" y="269.5" fill="#46524C" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.3" font-weight="400" letter-spacing="-0.15">streaming, Go backends &amp; analog SwiftUI apps.</text>
+  <text x="470" y="295" fill="#1C2B25" font-family="'JetBrains Mono', 'SF Mono', 'Geist Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.2">&gt; &quot;New languages expose old habits.&quot;</text>
 
-  <!-- Editorial Epigraph -->
-  <text x="470" y="290" fill="#1B2823" font-family="'Didot', 'Bodoni 72', 'Playfair Display', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-style="italic" font-size="13">“Pick up a new language to see old habits clearly.”</text>
-
-  <line x1="0" y1="309.5" x2="840" y2="309.5" stroke="#DAD4C7" stroke-width="1" />
+  <line x1="0" y1="318.5" x2="840" y2="318.5" stroke="#D7D1C4" stroke-width="1" />
 </svg>
