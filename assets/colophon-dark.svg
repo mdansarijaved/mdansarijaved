@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 54" width="840" height="54" fill="none">
+  <rect x="2.0" y="12" width="2.04" height="22" fill="#C91512" opacity="0.95" />
+  <rect x="7.5" y="12" width="2.04" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="14.7" y="12" width="0.68" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="18.5" y="12" width="2.04" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="25.7" y="12" width="2.72" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="32.0" y="12" width="1.36" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="36.7" y="12" width="2.72" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="43.0" y="12" width="1.36" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="47.7" y="12" width="2.72" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="54.0" y="12" width="2.72" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="62.1" y="12" width="2.04" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="67.6" y="12" width="2.04" height="22" fill="#C91512" opacity="0.95" />
+  <rect x="74.8" y="12" width="2.04" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="80.3" y="12" width="0.68" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="85.8" y="12" width="2.04" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="91.3" y="12" width="1.36" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="96.0" y="12" width="2.72" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="102.3" y="12" width="1.36" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="107.0" y="12" width="2.72" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="113.3" y="12" width="1.36" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="118.0" y="12" width="1.36" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="122.6" y="12" width="2.04" height="17" fill="#F2F7F4" opacity="0.8" />
+  <rect x="129.8" y="12" width="2.04" height="22" fill="#C91512" opacity="0.95" />
+  <text x="2" y="45" fill="#62706A" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="600" letter-spacing="2.6">9 770026 052026</text>
+
+  <!-- Center Starflare Emblem + Editorial Imprint -->
+  <polygon points="292,22 293.5,26.5 298,28 293.5,29.5 292,34 290.5,29.5 286,28 290.5,26.5" fill="#C91512" />
+  <text x="306" y="32" fill="#62706A" font-family="'Didot', 'Bodoni 72', 'Playfair Display', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-style="italic" font-size="13.5">Mumbai edition — printed on the internet.</text>
+
+  <!-- Inline Crimson Pip inside text so it never collides at any font metric! -->
+  <text x="839" y="31" text-anchor="end" fill="#F2F7F4" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.7"><tspan fill="#C91512">■  </tspan>OPEN TO SELECT COLLABORATIONS</text>
+</svg>

@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 318" width="840" height="318" fill="none">
+  <defs>
+    <linearGradient id="h-light-bg" x1="0" y1="0" x2="580" y2="318" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F4EC" />
+      <stop offset="100%" stop-color="#EDE7DB" />
+    </linearGradient>
+
+    <linearGradient id="h-light-crimsonGrad" x1="584" y1="0" x2="840" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DC1D1A" />
+      <stop offset="55%" stop-color="#C91512" />
+      <stop offset="100%" stop-color="#8F0B09" />
+    </linearGradient>
+
+    <pattern id="h-light-halftone" width="4.8" height="4.8" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <circle cx="2.4" cy="2.4" r="1.05" fill="#190404" opacity="0.27" />
+    </pattern>
+
+    <linearGradient id="h-light-chromeRule" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CCC5B8" />
+      <stop offset="46%" stop-color="#5F786E" />
+      <stop offset="70%" stop-color="#C91512" />
+      <stop offset="100%" stop-color="#CCC5B8" />
+    </linearGradient>
+
+    <linearGradient id="h-light-chromeLight" x1="600" y1="45" x2="800" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="30%" stop-color="#DEFFF0" />
+      <stop offset="68%" stop-color="#7EB59E" />
+      <stop offset="100%" stop-color="#1A2923" />
+    </linearGradient>
+
+    <linearGradient id="h-light-chromeDark" x1="610" y1="50" x2="795" y2="245" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050807" />
+      <stop offset="48%" stop-color="#13221D" />
+      <stop offset="82%" stop-color="#5B8C78" />
+      <stop offset="100%" stop-color="#DCFFEE" />
+    </linearGradient>
+
+    <radialGradient id="h-light-coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="48%" stop-color="#D4FFEB" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#D4FFEB" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="h-light-flareAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFB07A" stop-opacity="0.34" />
+      <stop offset="48%" stop-color="#050707" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#050707" stop-opacity="0" />
+    </radialGradient>
+
+    <clipPath id="h-light-posterClip">
+      <polygon points="0.5,0.5 825.5,0.5 839.5,14.5 839.5,317.5 0.5,317.5" />
+    </clipPath>
+
+    <!-- Clips starflare strictly below top folio header and above bottom spec bar -->
+    <clipPath id="h-light-chamberClip">
+      <rect x="480" y="38" width="360" height="218" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#h-light-posterClip)">
+    <!-- Main Poster Surface -->
+    <rect x="0" y="0" width="840" height="318" fill="url(#h-light-bg)" />
+
+    <!-- Right Saturated Crimson Halftone Field -->
+    <rect x="588" y="0" width="252" height="256" fill="url(#h-light-crimsonGrad)" />
+    <rect x="588" y="0" width="252" height="256" fill="url(#h-light-halftone)" />
+    <line x1="588.5" y1="0" x2="588.5" y2="256" stroke="#070909" stroke-width="1.5" opacity="0.75" />
+
+    <!-- Top Metadata Folio Strip -->
+    <text x="28" y="24.5" fill="#757E79" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="2.2">ISSUE NO. 05  //  MUMBAI · IST</text>
+    <text x="568" y="24.5" text-anchor="end" fill="#757E79" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="500" letter-spacing="2.0">CAT. 9770026</text>
+
+    <!-- Top-Right Live Badge -->
+    <circle cx="608" cy="21" r="3" fill="#ECFFF5">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <text x="619" y="24.5" fill="#F5FFFA" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="2.0">BITESPEED · LIVE</text>
+
+    <line x1="0" y1="37.5" x2="588" y2="37.5" stroke="#DAD4C7" stroke-width="1" />
+    <line x1="588" y1="37.5" x2="840" y2="37.5" stroke="#070909" stroke-width="1" opacity="0.42" />
+    <line x1="28.5" y1="38" x2="28.5" y2="42" stroke="#C4BEB2" stroke-width="1" opacity="0.45" />
+    <line x1="64.5" y1="38" x2="64.5" y2="42" stroke="#C4BEB2" stroke-width="1" opacity="0.45" />
+    <line x1="100.5" y1="38" x2="100.5" y2="42" stroke="#C4BEB2" stroke-width="1" opacity="0.45" />
+    <line x1="136.5" y1="38" x2="136.5" y2="42" stroke="#C4BEB2" stroke-width="1" opacity="0.45" />
+    <line x1="172.5" y1="38" x2="172.5" y2="42" stroke="#C4BEB2" stroke-width="1" opacity="0.45" />
+    <line x1="208.5" y1="38" x2="208.5" y2="42" stroke="#C4BEB2" stroke-width="1" opacity="0.45" />
+    <line x1="244.5" y1="38" x2="244.5" y2="42" stroke="#C4BEB2" stroke-width="1" opacity="0.45" />
+    <line x1="280.5" y1="38" x2="280.5" y2="42" stroke="#C4BEB2" stroke-width="1" opacity="0.45" />
+    <line x1="316.5" y1="38" x2="316.5" y2="42" stroke="#C4BEB2" stroke-width="1" opacity="0.45" />
+    <line x1="352.5" y1="38" x2="352.5" y2="42" stroke="#C4BEB2" stroke-width="1" opacity="0.45" />
+    <line x1="388.5" y1="38" x2="388.5" y2="42" stroke="#C4BEB2" stroke-width="1" opacity="0.45" />
+    <line x1="424.5" y1="38" x2="424.5" y2="42" stroke="#C4BEB2" stroke-width="1" opacity="0.45" />
+    <line x1="460.5" y1="38" x2="460.5" y2="42" stroke="#C4BEB2" stroke-width="1" opacity="0.45" />
+    <line x1="496.5" y1="38" x2="496.5" y2="42" stroke="#C4BEB2" stroke-width="1" opacity="0.45" />
+    <line x1="532.5" y1="38" x2="532.5" y2="42" stroke="#C4BEB2" stroke-width="1" opacity="0.45" />
+    <line x1="568.5" y1="38" x2="568.5" y2="42" stroke="#C4BEB2" stroke-width="1" opacity="0.45" />
+
+    <!-- Faceted Liquid-Chrome Anamorphic Starburst -->
+    
+  <g clip-path="url(#h-light-chamberClip)">
+    <circle cx="704" cy="145" r="84" fill="url(#h-light-flareAura)" />
+    <polygon points="705.3,156.9 715.9,143.7 693.8,47.5 692.1,146.3" fill="#050807" stroke="#050807" stroke-width="1.6" stroke-linejoin="miter" /><polygon points="696.4,152.3 711.3,152.6 786.0,65.8 696.7,137.4" fill="#050807" stroke="#050807" stroke-width="1.6" stroke-linejoin="miter" /><polygon points="692.7,147.2 706.2,156.3 833.6,119.8 701.8,133.7" fill="#050807" stroke="#050807" stroke-width="1.6" stroke-linejoin="miter" /><polygon points="696.1,139.7 698.7,152.9 788.6,202.0 709.3,137.1" fill="#050807" stroke="#050807" stroke-width="1.6" stroke-linejoin="miter" /><polygon points="702.5,135.3 694.3,146.5 717.1,228.0 713.7,143.5" fill="#050807" stroke="#050807" stroke-width="1.6" stroke-linejoin="miter" /><polygon points="715.3,142.8 701.8,133.7 545.0,175.9 706.2,156.3" fill="#050807" stroke="#050807" stroke-width="1.6" stroke-linejoin="miter" /><polygon points="711.9,150.3 709.3,137.1 607.8,80.1 698.7,152.9" fill="#050807" stroke="#050807" stroke-width="1.6" stroke-linejoin="miter" /><polygon points="708.7,140.5 699.5,140.3 650.8,196.4 708.5,149.7" fill="#050807" stroke="#050807" stroke-width="1.6" stroke-linejoin="miter" /><polygon points="698.6,144.0 703.0,150.4 778.6,159.5 705.0,139.6" fill="#050807" stroke="#050807" stroke-width="1.6" stroke-linejoin="miter" /><polygon points="701.9,150.1 709.1,147.1 728.0,85.7 698.9,142.9" fill="#050807" stroke="#050807" stroke-width="1.6" stroke-linejoin="miter" />
+    <polygon points="705.3,156.9 715.9,143.7 693.8,47.5" fill="url(#h-light-chromeDark)" /><polygon points="705.3,156.9 693.8,47.5 692.1,146.3" fill="url(#h-light-chromeLight)" /><polygon points="696.4,152.3 711.3,152.6 786.0,65.8" fill="url(#h-light-chromeDark)" /><polygon points="696.4,152.3 786.0,65.8 696.7,137.4" fill="url(#h-light-chromeLight)" /><polygon points="692.7,147.2 706.2,156.3 833.6,119.8" fill="url(#h-light-chromeDark)" /><polygon points="692.7,147.2 833.6,119.8 701.8,133.7" fill="url(#h-light-chromeLight)" /><polygon points="696.1,139.7 698.7,152.9 788.6,202.0" fill="url(#h-light-chromeDark)" /><polygon points="696.1,139.7 788.6,202.0 709.3,137.1" fill="url(#h-light-chromeLight)" /><polygon points="702.5,135.3 694.3,146.5 717.1,228.0" fill="url(#h-light-chromeDark)" /><polygon points="702.5,135.3 717.1,228.0 713.7,143.5" fill="url(#h-light-chromeLight)" /><polygon points="715.3,142.8 701.8,133.7 545.0,175.9" fill="url(#h-light-chromeDark)" /><polygon points="715.3,142.8 545.0,175.9 706.2,156.3" fill="url(#h-light-chromeLight)" /><polygon points="711.9,150.3 709.3,137.1 607.8,80.1" fill="url(#h-light-chromeDark)" /><polygon points="711.9,150.3 607.8,80.1 698.7,152.9" fill="url(#h-light-chromeLight)" /><polygon points="708.7,140.5 699.5,140.3 650.8,196.4" fill="url(#h-light-chromeDark)" /><polygon points="708.7,140.5 650.8,196.4 708.5,149.7" fill="url(#h-light-chromeLight)" /><polygon points="698.6,144.0 703.0,150.4 778.6,159.5" fill="url(#h-light-chromeDark)" /><polygon points="698.6,144.0 778.6,159.5 705.0,139.6" fill="url(#h-light-chromeLight)" /><polygon points="701.9,150.1 709.1,147.1 728.0,85.7" fill="url(#h-light-chromeDark)" /><polygon points="701.9,150.1 728.0,85.7 698.9,142.9" fill="url(#h-light-chromeLight)" />
+    <line x1="704.0" y1="145.0" x2="693.8" y2="47.5" stroke="#F4FFFA" stroke-width="0.9" opacity="0.9" /><line x1="704.0" y1="145.0" x2="786.0" y2="65.8" stroke="#F4FFFA" stroke-width="0.9" opacity="0.9" /><line x1="704.0" y1="145.0" x2="833.6" y2="119.8" stroke="#F4FFFA" stroke-width="0.9" opacity="0.9" /><line x1="704.0" y1="145.0" x2="788.6" y2="202.0" stroke="#F4FFFA" stroke-width="0.9" opacity="0.9" /><line x1="704.0" y1="145.0" x2="717.1" y2="228.0" stroke="#F4FFFA" stroke-width="0.9" opacity="0.9" /><line x1="704.0" y1="145.0" x2="545.0" y2="175.9" stroke="#F4FFFA" stroke-width="0.9" opacity="0.9" /><line x1="704.0" y1="145.0" x2="607.8" y2="80.1" stroke="#F4FFFA" stroke-width="0.9" opacity="0.9" /><line x1="704.0" y1="145.0" x2="650.8" y2="196.4" stroke="#F4FFFA" stroke-width="0.9" opacity="0.9" /><line x1="704.0" y1="145.0" x2="778.6" y2="159.5" stroke="#F4FFFA" stroke-width="0.9" opacity="0.9" /><line x1="704.0" y1="145.0" x2="728.0" y2="85.7" stroke="#F4FFFA" stroke-width="0.9" opacity="0.9" />
+    
+    <line x1="608" y1="160" x2="800" y2="130" stroke="#FFFFFF" stroke-width="1.4" opacity="0.75" />
+    <line x1="692" y1="77" x2="716" y2="213" stroke="#E6FFF3" stroke-width="1.1" opacity="0.65" />
+    <circle cx="704" cy="145" r="18" fill="url(#h-light-coreGlow)" />
+    <circle cx="704" cy="145" r="6" fill="#FFFFFF" />
+    
+    <g opacity="0.92">
+      <polygon points="752,177 754,189 766,191 754,193 752,205 750,193 738,191 750,189" fill="#E2FFF1" stroke="#050807" stroke-width="0.6" />
+      <circle cx="752" cy="191" r="3" fill="#FFFFFF" />
+      <polygon points="650,96 651.4,103.6 659,105 651.4,106.4 650,114 648.6,106.4 641,105 648.6,103.6" fill="#E2FFF1" />
+    </g>
+  </g>
+
+    <!-- Registration Crop Marks in Crimson Field -->
+    <g stroke="#080A0A" stroke-width="1.15" opacity="0.6">
+      <path d="M818 50 H826 V58" />
+      <path d="M608 50 H600 V58" />
+      <path d="M818 244 H826 V236" />
+    </g>
+    <text x="600" y="244" fill="#080A0A" opacity="0.78" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="1.8">FIG. 01 // CHROME</text>
+
+    <!-- Eyebrow -->
+    <rect x="28" y="64" width="8" height="8" fill="#C91512" />
+    <text x="44" y="72" fill="#C91512" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="2.5">SOFTWARE ENGINEER @ BITESPEED</text>
+
+    <!-- Monumental Editorial Nameplate -->
+    <text x="26" y="131" fill="#0B0E0D" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-2.2">JAVED <tspan fill="#1B2823" font-family="'Didot', 'Bodoni 72', 'Playfair Display', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-style="italic" font-weight="400" font-size="53" letter-spacing="-0.8">Ansari</tspan><tspan fill="#C91512">.</tspan></text>
+
+    <!-- Editorial Manifesto Copy (kept cleanly left of x=520) -->
+    <text x="28" y="168" fill="#1B2823" font-family="'Didot', 'Bodoni 72', 'Playfair Display', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-style="italic" font-size="18.5" font-weight="400">“The engineer behind the message — and the frames after dark.”</text>
+
+    <text x="28" y="198" fill="#47524C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">Building high-throughput WhatsApp, SMS, email &amp; voice pipelines, customer</text>
+    <text x="28" y="217" fill="#47524C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">journeys, and Postgres billing ledgers — plus WebGPU &amp; native iOS tools.</text>
+
+    <!-- Bottom 4-Column Chrome-Spec Strip -->
+    <rect x="0" y="256" width="840" height="62" fill="#EDE7DB" />
+    <line x1="0" y1="256.5" x2="840" y2="256.5" stroke="url(#h-light-chromeRule)" stroke-width="1.25" />
+
+    <line x1="210.5" y1="257" x2="210.5" y2="318" stroke="#DAD4C7" stroke-width="1" />
+    <line x1="420.5" y1="257" x2="420.5" y2="318" stroke="#DAD4C7" stroke-width="1" />
+    <line x1="630.5" y1="257" x2="630.5" y2="318" stroke="#DAD4C7" stroke-width="1" />
+
+    <text x="28" y="278" fill="#757E79" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600" letter-spacing="1.9">01 // CORE RUNTIME</text>
+    <text x="28" y="298" fill="#0B0E0D" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="-0.1">TypeScript · Node.js</text>
+
+    <text x="232" y="278" fill="#757E79" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600" letter-spacing="1.9">02 // DATA &amp; CLOUD</text>
+    <text x="232" y="298" fill="#0B0E0D" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="-0.1">Postgres · Prisma · AWS</text>
+
+    <text x="442" y="278" fill="#757E79" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600" letter-spacing="1.9">03 // GRAPHICS &amp; WEB</text>
+    <text x="442" y="298" fill="#0B0E0D" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="-0.1">Next.js · WebGPU · WGSL</text>
+
+    <rect x="652" y="270.5" width="5" height="5" fill="#C91512" />
+    <text x="663" y="278" fill="#C91512" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.9">04 // EXPLORING</text>
+    <text x="652" y="298" fill="#0B0E0D" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="-0.1">Go · SwiftUI</text>
+  </g>
+
+  <!-- Die-Cut Chamfered Outer Chrome Hairline Border -->
+  <polygon points="0.5,0.5 825.5,0.5 839.5,14.5 839.5,317.5 0.5,317.5" stroke="#D1CBC0" stroke-width="1" fill="none" />
+</svg>
